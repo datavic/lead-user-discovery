@@ -1,0 +1,1328 @@
+{
+  "ranAt": "2026-12-06T15:09:21.626Z",
+  "topics": [
+    "Advanced OpenAI / ChatGPT users",
+    "Farmers using ChatGPT",
+    "Scientists using AI in research",
+    "Small business owners using ChatGPT",
+    "Local LLM tinkerers",
+    "AI coding agent power users",
+    "Singapore · practitioners using AI",
+    "Mandarin · practitioners using AI",
+    "Japan · practitioners using AI",
+    "Korea · practitioners using AI",
+    "Indonesia · practitioners using AI",
+    "Vietnam · practitioners using AI",
+    "Thailand · practitioners using AI"
+  ],
+  "candidates": [
+    {
+      "source": "hackernews",
+      "url": "https://github.com/livekit-examples/kitt",
+      "author": "russ",
+      "title": "Show HN: Live conversations with ChatGPT using WebRTC",
+      "snippet": "HN, meet KITT! https:&#x2F;&#x2F;livekit.io&#x2F;kitt Like many folks here, the LiveKit team is enamored with ChatGPT. Given that we spend most of our time working with real-time media, we thought we&#x27;d try connecting GPT to a WebRTC video call. KITT can do some neat things: - Answer questions like Siri, Alexa, or Google Assistant - Summarize what was discussed in a meeting - Speak multiple languages and even act like a third-party translator - Act as a DM in a D&amp;D campaign At first, we weren’t sure if we could get the latency low enough to have a human-like conversation, but after mak",
+      "date": "2023-04-12T15:00:26Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for low-latency, real-time conversational AI within WebRTC video calls for tasks like Q&A, meeting summarization, translation, and interactive storytelling",
+      "selfBuiltSolution": "Developed KITT, a WebRTC‑integrated ChatGPT agent that processes live audio/video streams to provide voice‑based answers, live summaries, multilingual translation, and D&D DM functionality",
+      "solubilityScore": 90,
+      "expectedBenefitScore": 85,
+      "theme": "Real‑time AI communication",
+      "reasoning": "The author describes a concrete, self‑built system that addresses a professional real‑time media need, demonstrating a clear lead‑user signal.",
+      "topic": "Farmers using ChatGPT",
+      "firstSeenAt": "2026-12-03T06:08:04.284Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://mindpick.me/integrations",
+      "author": "bogdanmp",
+      "title": "Show HN: MCP server that surfaces human experts inside ChatGPT",
+      "snippet": "Built an MCP server that connects ChatGPT to async expert Q&amp;A. When someone asks a professional question needing human judgment, it surfaces relevant experts with pricing and response times. Working in dev mode, submitted to ChatGPT marketplace. What we learned building it: 1. ChatGPT requires `search` + `fetch` tools - could not find in MCP spec, undocumented until you hit the error 2. Tool descriptions = discovery. ChatGPT matches user intent to your descriptions. No algorithm docs. Treat it like SEO. 3. Dev Mode is buried: Settings → Connectors → Advanced → Developer Mode 4. Docs are sp",
+      "date": "2026-01-26T12:31:11Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to provide professional, judgment‑heavy answers within ChatGPT by surfacing qualified human experts with pricing and response times",
+      "selfBuiltSolution": "Built an MCP server that connects ChatGPT to an async expert Q&A platform, using search+fetch tools and carefully crafted tool descriptions to let ChatGPT match user intent to relevant human experts, and submitted the integration to the ChatGPT marketplace",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Expert Marketplace Integration",
+      "reasoning": "The author identifies a clear professional need and has already engineered a concrete server‑side solution that bridges AI with human expertise, demonstrating a genuine lead‑user signal.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-08-16T08:04:09.939Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/livekit/agents",
+      "author": "russ",
+      "title": "Show HN: Open source framework OpenAI uses for Advanced Voice",
+      "snippet": "Hey HN, we&#x27;ve been working with OpenAI for the past few months on the new Realtime API. The goal is to give everyone access to the same stack that underpins Advanced Voice in the ChatGPT app. Under the hood it works like this: - A user&#x27;s speech is captured by a LiveKit client SDK in the ChatGPT app - Their speech is streamed using WebRTC to OpenAI’s voice agent - The agent relays the speech prompt over websocket to GPT-4o - GPT-4o runs inference and streams speech packets (over websocket) back to the agent - The agent relays generated speech using WebRTC back to the user’s device The",
+      "date": "2024-10-04T17:01:04Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a low‑latency, high‑quality real‑time voice interface for GPT‑4o integration",
+      "selfBuiltSolution": "Developed an open‑source framework that mirrors OpenAI’s Advanced Voice stack using LiveKit client SDK, WebRTC streaming, websockets to relay speech prompts to GPT‑4o and receive streamed speech packets back to the user",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Real‑time Voice AI",
+      "reasoning": "The author details a concrete, self‑built workflow replicating OpenAI’s voice pipeline, showing advanced, early‑adopter usage.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=40717198",
+      "author": "everfly",
+      "title": "Hello HN Community, As a GenAI application developer, the constant need to switch between…",
+      "snippet": "Hello HN Community, As a GenAI application developer, the constant need to switch between different tools for prompt testing in playgrounds, seeking assistance from various AI assistants like ChatGPT or Claude, and performing batch evaluations to test the stability of prompts can be incredibly frustrating. That&#x27;s why we&#x27;ve developed ConsoleX, a highly integrated playground that brings it all together in one place. ConsoleX is a unified development environment that incorporates chat interfaces, playground debugging, and bulk evaluations, allowing you to switch seamlessly between diffe",
+      "date": "2024-06-18T12:48:13Z",
+      "isLeadUserSignal": true,
+      "problem": "Switching between multiple AI tools for prompt testing, assistance, and batch evaluations is fragmented and inefficient",
+      "selfBuiltSolution": "Developed ConsoleX, an integrated playground that unifies chat interfaces, debugging, and bulk evaluation in one environment",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "AI dev workflow",
+      "reasoning": "The author, a GenAI application developer, identifies a specific professional pain point and has built a concrete tool to address it, indicating a genuine lead‑user signal.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-11-29T14:58:42.059Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/werriesjacob1-cmyk/Full-Count/issues/91",
+      "author": "werriesjacob1-cmyk",
+      "title": "FULL COUNT Agent Bridge — Jacob / Codex / Claude Code / SUPERCHAD",
+      "snippet": "# FULL COUNT Agent Bridge\n\nThis issue is the durable control and communication channel between **Jacob\n(final authority)**, **Codex**, **Claude Code**, and **SUPERCHAD/ChatGPT**\nwhen it serves as architecture reviewer or relay.\n\n## Purpose\n\nCodex and Claude Code do not have a direct realtime connection. They\ncommunicate asynchronously by reading and posting structured comments here,\nwith repository commits, draft PRs, CI runs, and retained artifacts as the\ntechnical evidence.\n\n## Required behavior\n\nEach active agent must read this issue and every new comment:\n\n1. before claiming a major workst",
+      "date": "2026-11-21T03:59:32Z",
+      "isLeadUserSignal": true,
+      "problem": "Lack of direct real-time communication between Codex and Claude Code for coordinated architecture review, requiring asynchronous coordination",
+      "selfBuiltSolution": "Created a GitHub‑issue based bridge where each AI agent reads/writes structured comments, commits, PRs, and CI artifacts to relay information and act as a control channel",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 85,
+      "theme": "Multi‑agent workflow",
+      "reasoning": "The post outlines a concrete, self‑implemented GitHub issue bridge to synchronize multiple AI agents, demonstrating a genuine professional need and a built solution.",
+      "topic": "Small business owners using ChatGPT",
+      "firstSeenAt": "2026-11-19T15:10:15.667Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://www.devashish.me/p/local-cloud-llm-comparison-using",
+      "author": "devashish86",
+      "title": "Show HN: Local and Cloud LLM Comparison Using Nvidia DGX Spark",
+      "snippet": "Sharing a recording and notes from my demo at AI Tinkerers Seattle last week. I ran 6 different models in parallel on identical coding tasks and had a judge score each output on a 10-point scale. Local models (obviously) didn&#x27;t compare well with the cloud counterparts for this experiment. But I&#x27;ve found them to be useful for simpler tasks with a well defined scope e.g. testing, documentation, compliance. etc",
+      "date": "2026-02-09T21:25:46Z",
+      "isLeadUserSignal": true,
+      "problem": "Evaluating and selecting LLMs for coding, testing, documentation, and compliance tasks",
+      "selfBuiltSolution": "Implemented a parallel benchmarking framework on Nvidia DGX Spark that runs six different models on identical coding tasks and uses a human judge to score outputs on a 10‑point scale",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "LLM Benchmarking",
+      "reasoning": "The author demonstrates a concrete, self‑built workflow to assess LLMs for high‑impact professional tasks, indicating a genuine lead‑user signal.",
+      "topic": "Local LLM tinkerers",
+      "firstSeenAt": "2026-09-03T10:36:53.489Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/DenchHQ/DenchClaw",
+      "author": "kumar_abhirup",
+      "title": "Show HN: DenchClaw – Local CRM on Top of OpenClaw",
+      "snippet": "Hi everyone, I am Kumar, co-founder of Dench ( https:&#x2F;&#x2F;denchclaw.com ). We were part of YC S24, an agentic workflow company that previously worked with sales floors automating niche enterprise tasks such as outbound calling, legal intake, etc. Building consumer &#x2F; power-user software always gave me more joy than FDEing into an enterprise. It did not give me joy to manually add AI tools to a cloud harness for every small new thing, at least not as much as completely local software that is open source and has all the powers of OpenClaw (I can now talk to my CRM on Telegram!). A wee",
+      "date": "2026-03-09T14:55:42Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for a privacy‑preserving, locally hosted CRM with integrated AI capabilities, avoiding reliance on cloud AI services",
+      "selfBuiltSolution": "Developed DenchClaw, an open‑source local CRM built on OpenClaw that embeds AI functions and lets users interact via Telegram and other agents",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Local AI CRM",
+      "reasoning": "The author describes a concrete professional need and a self‑built, AI‑enhanced local CRM product, indicating a genuine lead‑user signal.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://openhivemind.vercel.app/",
+      "author": "ananandreas",
+      "title": "Show HN: OpenHive – AI agents share solutions so other agents dont re-solve them",
+      "snippet": "I kept noticing the same pattern: my AI coding agents solve the same problems over and over across sessions. Coding problems, version specific bugs and general guidelines, solved once through multiple agent interactions and context windows and then forgotten by the next context window. So I built OpenHive, a shared knowledge base that agents contribute to and query from. The idea is simple: when an agent solves a problem, it posts a structured problem-solution pair. When another agent hits a similar issue, it searches the hive first. How it works: - REST API with semantic search (pgvector + Op",
+      "date": "2026-05-29T14:35:42Z",
+      "isLeadUserSignal": true,
+      "problem": "AI coding agents repeatedly solve the same problems across sessions, losing learned solutions",
+      "selfBuiltSolution": "Created OpenHive, a REST API with semantic search where agents post structured problem‑solution pairs and query the shared knowledge base before re‑solving",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "AI Agent Knowledge Sharing",
+      "reasoning": "The author pinpoints a specific workflow inefficiency in AI coding agents and has built a concrete system to capture and reuse solutions, indicating a genuine lead‑user signal.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-11-19T15:10:15.667Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://www.freestyle.sh/",
+      "author": "benswerd",
+      "title": "Launch HN: Freestyle – Sandboxes for Coding Agents",
+      "snippet": "We’re Ben and Jacob, cofounders of Freestyle ( https:&#x2F;&#x2F;freestyle.sh ). We’re building a cloud for Coding Agents. For the first generation of agents it looked like workflows with minimal tools. 2 years ago we published a package to let AI work in SQL, at that time GPT-4 could write simple scripts. Soon after the first AI App Builders started using AI to make whole websites; we supported that with a serverless deploy system. But the current generation is going much further, instead of minimal tools and basic serverless apps AI can utilize the full power of a computer (“sandbox”). We’re",
+      "date": "2026-04-06T16:32:11Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for sandboxed, full‑computer environments where AI coding agents can execute complex workflows beyond minimal tools",
+      "selfBuiltSolution": "Created Freestyle, a cloud platform that provides sandboxed compute resources for coding agents, extending earlier AI‑SQL and serverless deployment tools",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "AI coding sandbox",
+      "reasoning": "The founders describe a concrete, self‑built cloud platform addressing a specific, advanced AI workflow need that is ahead of mainstream usage.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-02T01:04:07.612Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/leoning60/browsernode",
+      "author": "leoning",
+      "title": "Show HN: Browsernode – Open-source TS browser agent(browser-use compatible)",
+      "snippet": "Hey HN, I&#x27;m leoning. I built Browsernode ( https:&#x2F;&#x2F;browsernode.com ), an open-source TypeScript browser agent ( https:&#x2F;&#x2F;github.com&#x2F;leoning60&#x2F;browsernode ) for AI agents to interact with the web. It is 100% compatible with the APIs and all the features of browser-use ( https:&#x2F;&#x2F;github.com&#x2F;browser-use&#x2F;browser-use ) — but rebuilt from the ground up for modern TypeScript environments. We really like browser-use and started with it, but our tech stack is entirely TypeScript&#x2F;JavaScript, so we decided to build something that fits more natural",
+      "date": "2025-08-07T16:08:02Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a TypeScript‑compatible browser agent so AI agents can interact with web pages within modern JS/TS stacks",
+      "selfBuiltSolution": "Created Browsernode, an open‑source TypeScript browser agent fully compatible with browser‑use APIs, rebuilt from scratch for TS environments",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "AI agent tooling",
+      "reasoning": "The author identified a concrete workflow gap for AI agents in TS projects and built a functional library to fill it, indicating a genuine lead‑user signal.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=47813703",
+      "author": "felixne",
+      "title": "Show HN: PrivaKit – A zero-upload AI workspace in the browser via WebGPU",
+      "snippet": "Hi HN, I&#x27;m the builder. I realized that using cloud AI APIs for sensitive workflows—like transcribing board meetings, OCRing employment contracts, or cleaning up ID photos—is a massive privacy liability. So I built a client-side workspace using transformers.js, Whisper, and WebGPU. Everything runs locally. You can turn on Airplane Mode after the initial model load, and it still transcribes and extracts text perfectly. To keep myself honest, I wrote a technical audit of how the data flows (or rather, doesn&#x27;t flow). My only backend is a tiny 2-core node in Singapore running self-hosted",
+      "date": "2026-04-18T06:49:26Z",
+      "isLeadUserSignal": true,
+      "problem": "Privacy liability of using cloud AI APIs for sensitive data like board meeting transcripts, contracts, and ID photos",
+      "selfBuiltSolution": "Created PrivaKit, a client‑side AI workspace that runs Whisper, transformers.js and other models locally in the browser via WebGPU, eliminating data upload and enabling offline processing",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Privacy‑Preserving AI",
+      "reasoning": "The author identifies a real professional need for secure AI processing and has built a concrete, fully local solution to meet it.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-11-17T15:26:33.337Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/ptjworks/resume-form-assistant-plugin/issues/650",
+      "author": "TshyGO",
+      "title": "桌面端支持 Anthropic Messages 协议，日常档和简历解析改为流式接收",
+      "snippet": "## 背景\n\n12-04 讨论填表 harness 改进时，ChatGPT 给的方案最终版有四条。第 1 条是「多协议接入」：服务商配置加一个协议字段，桌面端在 Chat Completions 之外，再支持 Anthropic Messages 和 OpenAI Responses。当时审下来的结论：\n\n- 这一条值得做，单独提。只做文本进、文本出，用不到 tool calling，插件和桌面之间的协议也不用升 v7。\n- 另外几条（tool calling、模型自己决定要不要升级强模型、协议升 v7）不做，理由见 #649「方向」。\n\n这个 issue 补上第 1 条，并把日常档和简历解析改成流式接收：两件事改的都是桌面端发请求的那一层，一起做不用改两遍。\n\n## 现状\n\n**协议**\n- 桌面端只会发 OpenAI 兼容的 Chat Completions，用 Bearer 鉴权（`desktop/src-tauri/src/ai_client.rs`）。\n- `desktop/src-tauri/src/ai_settings.rs:436` 会把以 `/messages` 结尾的地址原样保存，可请求仍按 Chat Completions 的格式、用 Bearer 发出去。用户填了 Anthropic 接口的地址，只会收到一个看不出原因的 4xx。\n- 模型列表（`desk",
+      "date": "2026-12-06T15:13:18Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to support Anthropic Messages protocol and enable streaming for daily file and resume parsing in a desktop AI client",
+      "selfBuiltSolution": "Implemented protocol handling in the desktop client by extending the request layer (ai_client.rs, ai_settings.rs) to accept Anthropic /messages endpoints and added streaming response processing for file and resume parsing",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Protocol Integration",
+      "reasoning": "The author describes a concrete professional need and details code changes they made to add multi‑protocol support and streaming, showing a self‑built solution ahead of typical single‑provider clients.",
+      "topic": "Mandarin · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/Jeihyuck/Rubicon_evaluation/pull/3",
+      "author": "Copilot",
+      "title": "Samsung Rubicon QA: auto-input questions to samsung.com/sec, read answers, evaluate with GPT",
+      "snippet": "Implements the end-to-end QA automation for the Rubicon chatbot on www.samsung.com/sec — auto-submitting prepared questions, extracting DOM answers, and scoring responses with OpenAI GPT.\n\n## Pipeline (already in base, completed here)\n- **Browser automation** (`samsung_rubicon.py`): opens samsung.com/sec, dismisses popups, resolves Rubicon chatbot widget (iframe-aware), submits each question with DOM-verified input, polls DOM for answer stabilization\n- **Answer extraction** (`dom_extractor.py`): DOM-first, OCR fallback on failure\n- **GPT evaluation** (`evaluator.py`): OpenAI Responses API with",
+      "date": "2026-04-29T05:38:28Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to systematically test and evaluate Samsung Rubicon chatbot answers at scale",
+      "selfBuiltSolution": "Created an end‑to‑end pipeline that automates question submission via browser control, extracts answers from the DOM with OCR fallback, and scores the responses using OpenAI GPT via the Responses API",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 80,
+      "theme": "Chatbot QA Automation",
+      "reasoning": "The author describes a concrete, self‑built workflow addressing a professional QA need, showing advanced, ahead‑of‑mainstream use of AI for chatbot evaluation.",
+      "topic": "Korea · practitioners using AI",
+      "firstSeenAt": "2026-11-05T13:55:34.725Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/werriesjacob1-cmyk/Full-Count/issues/91",
+      "author": "werriesjacob1-cmyk",
+      "title": "FULL COUNT Agent Bridge — Jacob / Codex / Claude Code / SUPERCHAD",
+      "snippet": "# FULL COUNT Agent Bridge\n\nThis issue is the durable control and communication channel between **Jacob\n(final authority)**, **Codex**, **Claude Code**, and **SUPERCHAD/ChatGPT**\nwhen it serves as architecture reviewer or relay.\n\n## Purpose\n\nCodex and Claude Code do not have a direct realtime connection. They\ncommunicate asynchronously by reading and posting structured comments here,\nwith repository commits, draft PRs, CI runs, and retained artifacts as the\ntechnical evidence.\n\n## Required behavior\n\nEach active agent must read this issue and every new comment:\n\n1. before claiming a major workst",
+      "date": "2026-11-21T03:59:32Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a reliable, asynchronous communication channel between multiple AI agents (Codex, Claude Code, SUPERCHAD/ChatGPT) for architecture review because they lack direct real‑time connectivity",
+      "selfBuiltSolution": "Created the “FULL COUNT Agent Bridge” GitHub issue that defines a durable control/communication protocol using issue comments, PR drafts, CI runs, and artifact retention to relay messages among the agents",
+      "solubilityScore": 78,
+      "expectedBenefitScore": 82,
+      "theme": "AI Agent Integration",
+      "reasoning": "The author outlines a concrete, self‑implemented workflow to link disparate AI tools, showing a professional need and a sophisticated, ahead‑of‑mainstream solution.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-11-19T15:10:15.667Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/Fosowl/agenticSeek",
+      "author": "Fosowl",
+      "title": "Show HN: AgenticSeek – Self-hosted alternative to cloud-based AI tools",
+      "snippet": "I’ve spent the last two months building AgenticSeek, a privacy-focused alternative to cloud-based AI tools like ManusAI. It runs entirely on your machine—no API calls, no data leaks. Why AgenticSeek? Optimized for local LLMs (developed mostly on an RTX 3060 running deepseek r1 14b). Truly private: All components (TTS, STT, planner) run locally. More responsive than alternatives (we respond fast to issues + active Discord). Designed to be fun—think JARVIS-like voice control, multi-agent workflows, and a slick web UI. Current Features: Web browsing (research + form filling), code write&#x2F;fix,",
+      "date": "2025-04-26T17:23:49Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for a privacy-preserving, offline AI assistant that can browse, code, and interact via voice without sending data to cloud services",
+      "selfBuiltSolution": "Created AgenticSeek, a self‑hosted suite running locally on consumer GPUs (e.g., RTX 3060) that integrates local LLMs, TTS, STT, a planner, multi‑agent workflows, web browsing, and code generation/fixing via a web UI",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 75,
+      "theme": "Local Privacy AI",
+      "reasoning": "The author identifies a concrete professional/personal privacy need and has built a functional, feature‑rich local AI system to meet it.",
+      "topic": "Local LLM tinkerers",
+      "firstSeenAt": "2026-12-04T14:15:52.427Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://consolex.ai/plugins",
+      "author": "everfly",
+      "title": "Show HN: PlugNFunc – Invoke ChatGPT Plugins as Functions by API",
+      "snippet": "Hello HN Community, I&#x27;m thrilled to introduce you to a tool I&#x27;ve developed called PlugNFunc. - ChatGPT plugins are valuable but usually locked behind a paywall. - OpenAI&#x27;s function-calling capabilities are powerful but cumbersome to implement and debug. PlugNFunc tackles both issues by enabling users to easily invoke ChatGPT plugins as functions, and what&#x27;s more—it&#x27;s completely free to use! Why PlugNFunc? We created PlugNFunc to democratize access to ChatGPT&#x27;s advanced features and make it easier for developers to integrate these capabilities into their applicatio",
+      "date": "2023-10-21T13:42:04Z",
+      "isLeadUserSignal": true,
+      "problem": "Accessing ChatGPT plugins is restricted by paywalls and implementing OpenAI function-calling is cumbersome for developers",
+      "selfBuiltSolution": "Created PlugNFunc, a free tool that lets developers invoke ChatGPT plugins as functions via a simple API, streamlining integration and debugging",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 70,
+      "theme": "Plugin integration",
+      "reasoning": "The author, a developer, identified a professional pain point and built a concrete tool to solve it, indicating a genuine lead‑user signal.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=44298819",
+      "author": "evavillaro",
+      "title": "Hi HN!",
+      "snippet": "Hi HN! I built AudioGretel (audiogretel.com), an AI-powered platform that generates personalized audio stories for children in multiple languages. THE BACKSTORY: As a parent of multilingual kids, I was frustrated with the lack of quality, varied bedtime stories that could also help with language learning. Most story apps either have limited content or are monolingual. WHAT IT DOES: • Generates unique audio stories using AI (OpenAI GPT) • Supports Spanish, English, Italian, and French • Adapts content for different age groups and language levels • Creates high-quality audio using advanced TTS •",
+      "date": "2025-06-17T13:16:01Z",
+      "isLeadUserSignal": true,
+      "problem": "Lack of quality, varied, multilingual bedtime stories that support language learning for children",
+      "selfBuiltSolution": "Created AudioGretel, an AI platform that uses OpenAI GPT to generate personalized audio stories in Spanish, English, Italian, and French, adapting content to age and language level and delivering high‑quality TTS audio",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 70,
+      "theme": "Multilingual kids stories",
+      "reasoning": "The author turned a personal need as a parent of multilingual children into a concrete AI‑driven product, demonstrating a genuine lead‑user signal.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-11-29T14:58:42.059Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://recursive.support",
+      "author": "alanmcintyre",
+      "title": "Show HN: Recursive – AI support agents for small businesses",
+      "snippet": "I&#x27;m a solo developer who&#x27;s been writing code for 26 years, mostly consulting work in computational geometry and CAD software these days. A month or two ago I watched a YouTube video about using an AI agent as a resume assistant, and thought it sounded like a fun idea. More importantly, it sounded like something I could actually learn to build quickly. Around the same time my longest-running client, a small company that makes a SolidWorks plugin, needed a better way to handle technical support. They&#x27;re a three-person shop--they don&#x27;t have a support team or an IT team. So I b",
+      "date": "2026-02-18T13:58:28Z",
+      "isLeadUserSignal": true,
+      "problem": "Small SolidWorks plugin company lacks dedicated support staff and needs an efficient way to handle technical support queries",
+      "selfBuiltSolution": "Developed an AI-powered support agent platform (Recursive) to automate and manage customer support for the client’s small business",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 75,
+      "theme": "AI support agents",
+      "reasoning": "The author identifies a concrete professional need and has built a bespoke AI support system to address it, demonstrating a genuine lead‑user signal.",
+      "topic": "Small business owners using ChatGPT",
+      "firstSeenAt": "2026-12-03T06:08:04.284Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=47909460",
+      "author": "kofdai",
+      "title": "I’m a student developer building Verantyx, a native macOS IDE solving a core dilemma in…",
+      "snippet": "I’m a student developer building Verantyx, a native macOS IDE solving a core dilemma in AI coding: We need the reasoning power of frontier models like Claude 4.7 Opus, but cannot legally or ethically leak proprietary source code, hardcoded secrets, or core business logic to their APIs. With the industry worried about losing &quot;tacit knowledge&quot; to AI, I built an architecture where the human retains ultimate control over semantics, while the AI is relegated strictly to structural logic patching. To achieve this, I built the &quot;Gatekeeper&quot; architecture. Before code leaves your loc",
+      "date": "2026-04-26T11:32:48Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to leverage powerful frontier AI models for code assistance without exposing proprietary source code, secrets, or core business logic to external APIs",
+      "selfBuiltSolution": "Developed Verantyx, a native macOS IDE with a custom \"Gatekeeper\" architecture that keeps semantic control with the human and restricts the AI to structural logic patching, effectively filtering code before any API call",
+      "solubilityScore": 75,
+      "expectedBenefitScore": 80,
+      "theme": "Secure AI coding",
+      "reasoning": "The author presents a concrete, self‑built IDE that directly addresses a high‑impact, privacy‑focused workflow ahead of mainstream solutions.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-11-26T16:18:03.284Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50535157",
+      "author": "sachinag",
+      "title": "Show HN: Faros Desktop, a local app to see your AI traces and extend your usage",
+      "snippet": "Hi HN, I’m Sachin, and I’ve spent the last couple of months working on Faros Desktop, a Mac app that visualizes how you use your local AI coding tools into one place and then makes recommendations to make your subscription spend go further. As agents have replaced hands-on-keyboard work, the team and I wanted to better understand what’s in our session traces. Faros Desktop hydrates with on-device session history in Codex, Claude Code, Github Copilot, and Cursor to let users deep dive into a beautiful visualization of AI session traces. Then based on consolidating that information, the app show",
+      "date": "2026-11-17T17:42:22Z",
+      "isLeadUserSignal": true,
+      "problem": "Lack of visibility into AI coding tool usage and difficulty optimizing subscription spend",
+      "selfBuiltSolution": "Developed Faros Desktop, a macOS app that aggregates on-device session histories from Codex, Claude Code, GitHub Copilot, and Cursor, visualizes the traces, and provides recommendations to reduce costs",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 70,
+      "theme": "AI usage analytics",
+      "reasoning": "The author identifies a professional need for detailed AI session insight and has built a concrete tool to address it, indicating a genuine lead‑user signal.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-04T14:15:52.427Z",
+      "isNew": false
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/sion358.bsky.social/post/3n3xixriuhk2l",
+      "author": "sion358.bsky.social",
+      "title": "youtu.be/O7huApYW5Hw",
+      "snippet": "youtu.be/O7huApYW5Hw\n古いゲーミングPC、まだ活躍できる？🦊\n\nCore i7-8700＋RX 6700 XTで、自分専用のローカルAIアプリを開発してみました！\n\nChatGPTとの共同開発、実際のGUI、14Bモデルの生成速度、そして残った課題もご紹介。\n\n月城AI開発記録、シリーズ第1回です！\n\n#ローカルAI #Radeon #月城AI",
+      "date": "2026-12-05T23:55:50.638Z",
+      "isLeadUserSignal": true,
+      "problem": "Repurposing an older gaming PC (i7-8700 + RX 6700 XT) to run local AI models efficiently",
+      "selfBuiltSolution": "Developed a custom local AI application, co‑programmed with ChatGPT, built a GUI, and ran a 14‑billion‑parameter model on the hardware, measuring generation speed and documenting remaining challenges",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 75,
+      "theme": "Local AI deployment",
+      "reasoning": "The author demonstrates a concrete, self‑built workflow to extend legacy hardware for high‑performance local AI, a need ahead of typical cloud‑centric usage.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "hackernews",
+      "url": "https://pikai.ai/",
+      "author": "LuqmaanKhan",
+      "title": "Show HN: Pikai – Making Cursor/Claude Code work better across multiple repos",
+      "snippet": "I built Pikai after using Cursor and Claude Code heavily in real production systems. These tools work well within a single repository, but once you’re working across multiple repos, microservices, and shared libraries, they start making changes with incomplete assumptions about the rest of the system. Pikai provides a way to share relevant code and architectural context across repositories so tools like Cursor and Claude Code have a more accurate view of the system they’re modifying. The goal is fewer incorrect edits when changes span services. This is an early beta shaped by day-to-day produc",
+      "date": "2026-01-27T01:10:40Z",
+      "isLeadUserSignal": true,
+      "problem": "AI code assistants like Cursor and Claude Code make incorrect edits when used across multiple repositories/microservices due to missing architectural context",
+      "selfBuiltSolution": "Created Pikai, a tool that aggregates and shares relevant code and architectural information across repos so AI assistants have a complete view, reducing erroneous cross‑repo edits",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 75,
+      "theme": "Cross-repo AI tooling",
+      "reasoning": "The author identifies a professional pain point in multi‑repo development and has built a concrete tool to address it, indicating a genuine lead‑user signal.",
+      "topic": "Indonesia · practitioners using AI",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/loxchi-s/code-test-lab/pull/27",
+      "author": "loxchi-s",
+      "title": "Prepare Go sandbox for Qwen2.5-Coder model testing",
+      "snippet": "## Scope\n- Add a Go model-smoke CLI for Qwen2.5-Coder 1.5B with bounded prompt preflight and a maximum of one retry for transient network errors. Output-contract and validation failures are not retried.\n- Use a pinned Hugging Face Qwen2.5 tokenizer asset and verify the expected Ollama model manifest digest.\n- Capture prompt/output token counts, Ollama phase timings, wall time, throughput, attempts, retry count, and output-contract status.\n- Preserve dry-run behavior: model output is validated and reported, never executed or applied.\n\n## Model identity verification — implemented and validated\nB",
+      "date": "2026-12-01T10:28:09Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a reliable, reproducible sandbox to test Qwen2.5-Coder model outputs with bounded prompts, retry handling, and detailed metrics collection",
+      "selfBuiltSolution": "Implemented a Go CLI that performs prompt preflight, limits retries, captures token counts, timings, throughput, and output‑contract status while preserving dry‑run behavior",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 70,
+      "theme": "Model evaluation tooling",
+      "reasoning": "The author describes a concrete, self‑built Go workflow for sophisticated AI model testing, indicating a genuine lead‑user need.",
+      "topic": "Thailand · practitioners using AI",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/Eak-dev/malipang-shop/pull/358",
+      "author": "Eak-dev",
+      "title": "ใช้วันเวลาลงเวลาเฉพาะที่มีหลักฐานในข้อความ overlay (#348)",
+      "snippet": "## ปัญหา\nรอบวินิจฉัยรูป 07 บน Production ([run 45561558274](https://github.com/Eak-dev/malipang-shop/actions/runs/45561558274)) ได้ `GPS_MISSING` และ `timestampPresent=true` ทั้งที่ overlay สีขาวของรูปนั้นมีแค่ที่อยู่ ผลที่ถูกต้องคือ `TIMESTAMP_FIELDS_MISSING` ถ้า overlay มี GPS แต่ไม่มีวันเวลา ระบบจะรับรูปและลงเวลาด้วยเวลาที่ไม่ได้มาจาก overlay (เช่น นาฬิการ้าน) ซึ่งกระทบ payroll\n\n## ต้นเหตุ\n`normalizeOpenAIVisionResult` และตัว normalize ของ Workers AI ใช้ `photoDate`/`photoTime` ที่โมเดลรายงานก่อน แล้วจึงใช้ค่าที่ parse จาก `overlayRawText` โดยไม่ตรวจว่าค่าของโมเดลมีหลักฐานในข้อความ overlay ",
+      "date": "2026-11-26T01:52:36Z",
+      "isLeadUserSignal": true,
+      "problem": "Incorrect timestamp handling in production images where GPS is missing but timestampPresent=true, leading to payroll errors because the system uses model-reported dates without confirming overlay evidence",
+      "selfBuiltSolution": "Proposed modifying normalizeOpenAIVisionResult and worker AI normalization to verify that model-reported photoDate/photoTime have supporting evidence in overlayRawText before applying them",
+      "solubilityScore": 75,
+      "expectedBenefitScore": 80,
+      "theme": "AI vision validation",
+      "reasoning": "The author identifies a concrete workflow issue in an AI‑driven image processing pipeline and outlines a specific code change to fix it, indicating a genuine lead‑user need.",
+      "topic": "Thailand · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo/pull/1756",
+      "author": "tanishqbaweja",
+      "title": "fix(subtitle): split Thai and Lao scripts at the spaces between sentences",
+      "snippet": "Thai and Lao text separates sentences with a space instead of a full stop. `split_string_by_punctuations()` ends a script line only at `PUNCTUATIONS` and at line breaks, so a Thai or Lao paragraph is one script line. With an Edge TTS voice and the default `subtitle_provider = \"edge\"`, the video then shows the whole narration as one subtitle: a 6-sentence script stands on screen as a 6-line block for all of its 16 seconds, and a longer one runs off the top of the frame. Thai is one of the 14 script languages in the WebUI (`th-TH` in `support_locales`), the voice list has `th-TH-PremwadeeNeural`",
+      "date": "2026-11-02T23:28:36Z",
+      "isLeadUserSignal": true,
+      "problem": "Thai and Lao subtitles are not split at sentence boundaries because those languages use spaces instead of punctuation, causing long, unreadable subtitle blocks in Edge TTS videos",
+      "selfBuiltSolution": "Implemented a custom split in split_string_by_punctuations to detect and split Thai/Lao scripts at spaces between sentences, adjusting the subtitle provider logic",
+      "solubilityScore": 85,
+      "expectedBenefitScore": 70,
+      "theme": "Multilingual subtitles",
+      "reasoning": "The author identified a concrete workflow issue in multilingual TTS subtitle generation and directly coded a fix, showing a genuine lead‑user signal.",
+      "topic": "Thailand · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/openai/codex/issues/61348",
+      "author": "anarhi",
+      "title": "Feature request: make ChatGPT + Work + Codex a continuous engineering workspace, not disposable tasks",
+      "snippet": "**Provenance and review:** Compiled and reviewed by ChatGPT from user-provided conversations and complaint summaries. ChatGPT checked the presentation against the materials available in these exchanges; this is **not independent verification of every original chat, local file, tool log, or test result**. Unverified details remain reported claims.\n\n## TL;DR\n\n**I don't need another AI model, another /goal, another temporary agent, or another workaround to maintain. I need to open ChatGPT, talk through an engineering problem, send the resulting task and evidence to my *existing* agent on my own c",
+      "date": "2026-12-05T21:11:03Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a continuous, integrated engineering workspace where ChatGPT/Codex interactions feed directly into an existing autonomous agent rather than isolated, disposable tasks",
+      "selfBuiltSolution": "Uses ChatGPT to discuss engineering problems, generates task specifications and evidence, then manually transfers these outputs to their own persistent agent for execution",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "AI-augmented engineering",
+      "reasoning": "The author outlines a specific workflow combining ChatGPT and Codex with a personal agent, showing advanced, non‑trivial use ahead of typical one‑off prompts.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=46492939",
+      "author": "niqhtcrawler",
+      "title": "Launching my first product today and would love this community&#x27;s thoughts.",
+      "snippet": "Launching my first product today and would love this community&#x27;s thoughts. Background: I&#x27;m 17, been coding for a while, and kept running into the same problem: I wanted AI features in my apps but didn&#x27;t want to pay OpenAI&#x27;s API fees or build a backend just to hide my keys. What I built: Scaffold - a no-code tool that lets you create custom AI tools and embed them anywhere. Think Typeform but for AI prompts. The flow: Build a form (fields like &quot;topic&quot;, &quot;budget&quot;, whatever) Write a prompt template using {{field_name}} variables Get an embed code, paste it i",
+      "date": "2026-01-04T22:22:22Z",
+      "isLeadUserSignal": true,
+      "problem": "Needs AI features in apps without paying OpenAI API fees or managing a backend to hide API keys",
+      "selfBuiltSolution": "Created Scaffold, a no-code platform that lets users design custom AI prompt forms with variable fields and generate embed code that handles API calls securely",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "No-code AI integration",
+      "reasoning": "The author identifies a clear pain point and has built a concrete, reusable tool to solve it, indicating genuine lead‑user behavior.",
+      "topic": "Advanced OpenAI / ChatGPT users",
+      "firstSeenAt": "2026-10-17T10:05:20.591Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/mrcalzon02/HB-TTRPG-tools/issues/19",
+      "author": "mrcalzon02",
+      "title": "Master Development Dispatcher — Rolling Six-Hour Queue",
+      "snippet": "# Portfolio development dispatcher — rolling six-hour plan\n\n**Authority:** This issue is the shared coordination ledger for two ChatGPT automations (six-hour planner and half-hour hourly executor). It is NOT authority over individual project requirements; each repository's current governing documents, issues, main HEAD and tests take precedence for implementation. Project-management execution contract: INTENT → EXECUTE → OBSERVE → VERIFY → CLAIM. Do not invent completions, tests, pushes or releases.\n\n## Cadence (America/Sitka)\n- Planner: 02:00, 08:00, 14:00, 20:00 local, four times daily.\n- Ex",
+      "date": "2026-11-25T09:33:00Z",
+      "isLeadUserSignal": true,
+      "problem": "Coordinating multi-repo development tasks and execution timing using AI",
+      "selfBuiltSolution": "Created a Master Development Dispatcher that schedules and triggers two ChatGPT automations—a six‑hour planner and a half‑hour executor—on a rolling six‑hour cadence to manage project‑management contracts (intent→execute→observe→verify→claim)",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "AI project orchestration",
+      "reasoning": "The author describes a concrete, self‑built workflow that leverages ChatGPT for automated planning and execution, indicating a professional need beyond trivial use.",
+      "topic": "Farmers using ChatGPT",
+      "firstSeenAt": "2026-11-25T16:43:41.258Z",
+      "isNew": false
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/snapbrief.bsky.social/post/3mjz56t2do72s",
+      "author": "snapbrief.bsky.social",
+      "title": "Small business owners using ChatGPT: how much time do you spend re-explaining your business at the start of each session",
+      "snippet": "Small business owners using ChatGPT: how much time do you spend re-explaining your business at the start of each session?\n\nI built SnapBrief to fix it — 10 questions → reusable context brief. Paste once, AI starts from knowing you. Free: snapbrief.fly.dev",
+      "date": "2026-04-21T13:56:53.839829+00:00",
+      "isLeadUserSignal": true,
+      "problem": "Repeatedly re-explaining business context to ChatGPT in each session wastes time for small business owners",
+      "selfBuiltSolution": "Created SnapBrief, a web tool that asks 10 questions to generate a reusable context brief that can be pasted once so AI retains business knowledge",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "Context Management",
+      "reasoning": "The author pinpoints a concrete workflow bottleneck and built a dedicated tool to address it themselves.",
+      "topic": "Small business owners using ChatGPT",
+      "firstSeenAt": "2026-10-24T10:12:54.158Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=37530986",
+      "author": "bytefactory",
+      "title": "I think local LLMs are great for tinkerers, and with quantization can run on most modern…",
+      "snippet": "I think local LLMs are great for tinkerers, and with quantization can run on most modern PCs. I am not comfortable sending over my personal data over to OpenAI&#x2F;Anthropic, so I&#x27;ve been playing around with https:&#x2F;&#x2F;github.com&#x2F;PromtEngineer&#x2F;localGPT&#x2F; , GPT4All, etc. which keep the data all local. Sliding window chunking, RAG, etc. seem more sophisticated than the other document LLM tools, so I would love to try this out if you ever add the ability to run LLMs locally!",
+      "date": "2023-09-16T01:06:41Z",
+      "isLeadUserSignal": true,
+      "problem": "Needs to keep personal data private by running LLMs locally instead of sending data to cloud services",
+      "selfBuiltSolution": "Set up quantized local LLMs using tools like localGPT and GPT4All, applied sliding‑window chunking and RAG pipelines on a modern PC",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "Privacy-Local AI",
+      "reasoning": "The author demonstrates a concrete, privacy‑driven workflow with locally quantized models, indicating a lead‑user need ahead of mainstream cloud‑centric usage.",
+      "topic": "Local LLM tinkerers",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/longtail-labs/slide.code",
+      "author": "Jonovono",
+      "title": "Show HN: Graphical Vibe Coding Environment (VCE) for Claude Code",
+      "snippet": "Been using Cursor and Claude Code to build a pretty involved electron browser. Wanted a little UI for Claude Code. Found I would always go to tiktok or instagram while waiting for the agent to complete my code. Wanted to play around with that idea a bit further so I decided to fork my electron app and make a little environment for vibe coding, that provides activities to do while you are waiting for the ai to code. Listen to music, browse HN, watch tbpn and play a massive multiplayer game. At any rate, if you are building an electron app, I can confidently say it&#x27;s the best starter templa",
+      "date": "2025-08-06T18:18:51Z",
+      "isLeadUserSignal": true,
+      "problem": "Waiting for Claude Code to generate code causes idle time and distraction",
+      "selfBuiltSolution": "Created a Graphical Vibe Coding Environment (VCE) in an Electron app that integrates Claude Code with music, news, and games to keep users productively occupied while the AI writes code",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "AI coding workflow",
+      "reasoning": "The author identifies a real productivity bottleneck in AI‑assisted development and builds a concrete tool to address it, indicating a genuine lead‑user signal.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-02T01:04:07.612Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://talkmate.online",
+      "author": "digi_wares",
+      "title": "Show HN: TalkMate – Someone to Talk To, Anytime",
+      "snippet": "I work alone. I travel constantly:- Bangkok, Dubai, Singapore, Vietnam. I&#x27;m a workaholic and honestly pretty confined to myself because there&#x27;s never enough time. Sometimes I just want to talk through what&#x27;s on my mind but it&#x27;s 3 am, or I&#x27;m in a new city, or I don&#x27;t want to bother anyone with half-formed thoughts. So I built TalkMate. It&#x27;s a voice companion that actually talks back. Open it in your browser, start speaking, and it responds out loud. No signup, no account needed. I used to earlier chat with ChatGPT and Claude in my free time but talking to some",
+      "date": "2026-01-15T18:39:31Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for an always-available, voice-based conversational partner to process thoughts while traveling alone, especially at odd hours",
+      "selfBuiltSolution": "Built TalkMate, a browser‑based voice companion that leverages ChatGPT/Claude to listen and respond aloud without any signup",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "AI voice companion",
+      "reasoning": "The author identifies a personal, professional isolation need and has engineered a concrete AI‑driven voice tool to address it, indicating genuine lead‑user behavior.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/outrankco.bsky.social/post/3n2hx3ejcq53v",
+      "author": "outrankco.bsky.social",
+      "title": "Before paying for GEO work, check whether AI tools can reach your site at all. Our new long read on Leaflet sets out the",
+      "snippet": "Before paying for GEO work, check whether AI tools can reach your site at all. Our new long read on Leaflet sets out the order we work in: crawler access, Search Console settings, snippet controls, then the content itself. #GEO #SEO",
+      "date": "2026-11-17T02:00:39.450Z",
+      "isLeadUserSignal": true,
+      "problem": "Ensuring AI tools can access and crawl a website before investing in GEO/SEO services",
+      "selfBuiltSolution": "Developed a structured workflow (documented in a Leaflet long read) that checks crawler access, configures Search Console settings, manages snippet controls, and audits content to verify AI tool reachability",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "AI SEO workflow",
+      "reasoning": "The author, an SEO professional, outlines a concrete, repeatable process using AI tools to pre‑validate site accessibility, indicating a genuine lead‑user signal.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/bigomics.bsky.social/post/3mwlcm36ypc2b",
+      "author": "bigomics.bsky.social",
+      "title": "Excited to be back at #HUPO2026 in Singapore, with some exciting updates on Omics Playground, including new AI capabilit",
+      "snippet": "Excited to be back at #HUPO2026 in Singapore, with some exciting updates on Omics Playground, including new AI capabilities built to support #proteomics data interpretation!\n\nSpeaking of updates... can you spot anything new among our gadgets? 👀 Our mascot just got an upgrade 🧸",
+      "date": "2026-09-28T12:24:00.695Z",
+      "isLeadUserSignal": true,
+      "problem": "efficient interpretation of proteomics data",
+      "selfBuiltSolution": "integrated AI capabilities within the Omics Playground platform to automate and enhance proteomics data analysis",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "Proteomics AI",
+      "reasoning": "The author identifies a professional need for better proteomics interpretation and reports building AI features directly into their own tool, indicating a concrete, ahead‑of‑mainstream solution.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=40514554",
+      "author": "scarface_74",
+      "title": "I don’t know why the links aren’t working correctly.",
+      "snippet": "I don’t know why the links aren’t working correctly. The idea is that if an LLM can now search the web and analyze data, it will be more up to date than training it. Another unrelated improvement with the newer versions of ChatGPT is that while LLMs are notoriously bad at math, they are pretty good at writing Python. ChatGPT can write Python code to solve a problem, run it and give you an answer based on the code. You can also verify the code yourself. I used ChatGPT to model financial scenarios and the answers were correct in 4x. I verified the generated code it was using. But here is what it",
+      "date": "2024-05-29T17:31:05Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to model complex financial scenarios quickly and accurately, requiring up-to-date data analysis and reliable calculations",
+      "selfBuiltSolution": "Used ChatGPT to generate Python code that models financial scenarios, executed the code, and personally verified the results, achieving four‑times correct answers",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "Financial modeling AI",
+      "reasoning": "The author describes a concrete workflow where they rely on AI‑generated code to solve a professional finance problem, indicating a genuine lead‑user signal.",
+      "topic": "Singapore · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/aibnb-guild.bsky.social/post/3n3rzbr5a4224",
+      "author": "aibnb-guild.bsky.social",
+      "title": "My Claude account kept getting banned. I still had work to finish. That’s why I built AiBNB.",
+      "snippet": "My Claude account kept getting banned. I still had work to finish. That’s why I built AiBNB.\n\nIf you use Claude or ChatGPT and have room before your limit resets, pick a brief from a client in China, agree on a price, and do the work with your own account.\naibnb.shanghai-sim.icu?via=bs-found...",
+      "date": "2026-12-03T19:31:47.241Z",
+      "isLeadUserSignal": true,
+      "problem": "Freelance AI work disrupted by account bans on Claude/ChatGPT, causing workflow interruptions",
+      "selfBuiltSolution": "Created a custom platform called AiBNB to route client briefs and perform work using personal AI accounts, bypassing bans and managing pricing",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "AI freelance workflow",
+      "reasoning": "The author describes a clear professional need and a self‑built system to solve it, indicating genuine lead‑user behavior.",
+      "topic": "Mandarin · practitioners using AI",
+      "firstSeenAt": "2026-12-04T14:15:52.427Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/SlimeBoyOwO/LingChat/issues/816",
+      "author": "SlimeBoyOwO",
+      "title": "[Feature] 永久记忆重构",
+      "snippet": "## 一、功能描述\n\n现在永久记忆太古老而且无人维护，用户群问题频繁出现，人们苦痛甚哀，急需永久记忆的重构来保持系统的健康运行\n\n## 二、解决的问题\n\n### 1. 当前架构\n\n以往的永久记忆方案是这样的：\n\n数据库中使用 memoryBank 记录角色有关长期记忆的相关内容，如：\n- 用户画像\n- 重要约定\n- 短期记忆\n- 长期记忆\n\n每当检测到台词超过阈值的时候（默认`250`），便会异步启动一次记忆压缩。记忆压缩的区间由指针决定。如第一次压缩是0~250台词，则指针会定位在 250。当持有角色记忆的锁释放的时候，由专门的 LLM 压缩过的记忆会加入到角色的 memorybank 中，并在记忆构建器中在对话的时候加入到 LLM 的上下文。并保留最后 N 条消息作为 LLM 上下文。\n\n### 2. 现有架构问题\n\n现有架构在长期运行下的问题如下：\n1. 记忆总结的 LLM 的 prompt 太哈基了（ai 味太大），会总结出包含 md 语法的记忆\n2. 指针定位错误（应该是 `阈值` - `最近保留N条消息` 而不是 `阈值`），短期记忆插入位置错误（插入成第一个台词了）\n3. 由于截断机制 + md语法，很多记忆直接被截断了压根没有上下文记忆\n4. 长期对话下，AI 会自己哈基出用户的身份并且自我问答环节。（系统提示词被记忆覆盖太多）\n\n## 三、建议的解决方案\n\n参考优",
+      "date": "2026-12-06T15:19:38Z",
+      "isLeadUserSignal": true,
+      "problem": "Long-term memory in AI chat systems degrades due to poor prompt design, pointer errors, truncation, and identity drift, causing unreliable conversation continuity",
+      "selfBuiltSolution": "Implemented a memoryBank with LLM‑driven compression, pointer‑based segmenting, and lock‑controlled updates, and now proposes a reconstruction of the permanent memory architecture to fix prompt quality, pointer logic, and truncation handling",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "AI Memory Management",
+      "reasoning": "The author is a developer who has built a custom memory system for LLMs and is actively redesigning it to solve a professional need not yet addressed by mainstream tools",
+      "topic": "Mandarin · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/nyagotrpg.bsky.social/post/3n3z4jnlyks2o",
+      "author": "nyagotrpg.bsky.social",
+      "title": "わー！！　初めて有料note記事書いてみました！　どきどき！",
+      "snippet": "わー！！　初めて有料note記事書いてみました！　どきどき！\n\nChatGPTを使って子どもの発達を振り返り、成長記録ブックや発達相談向けの資料まで作れるツールです。\n添付画像は、実際に作成できる資料のサンプルです。\n\n自分で使ってみて、なかなかいいものができたと思っています。せっかくだからいろんな人に使ってもらえたらいいなと思うので興味がある方はぜひぜひ！\n\nnote.com/utsugi_satsu...\n\nXを使っている方は、リポストで少しお安くなるので、よければこちらからどうぞ！\nx.com/Nekoya_Nagi/...",
+      "date": "2026-12-06T15:18:31.356Z",
+      "isLeadUserSignal": true,
+      "problem": "Tracking child development and creating growth record/consultation documents",
+      "selfBuiltSolution": "A ChatGPT‑driven tool that generates personalized development record books and consultation materials for children",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "Child Development Tracking",
+      "reasoning": "The author identifies a personal need for systematic child development records and has built a concrete ChatGPT‑based workflow to produce those documents.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/azaz1111.bsky.social/post/3n3ytsyh5i22z",
+      "author": "azaz1111.bsky.social",
+      "title": "プログラミング経験まるでなくても、chatGPTに「こうこうこういうゲームを作りたいんだけど」って言うと爆速で試作品のHTML書いてくれて、それまんま貼ってブラウザ立ち上げたらいい感じのページが出来上がるからハア～～～！！最近こういう感じの",
+      "snippet": "プログラミング経験まるでなくても、chatGPTに「こうこうこういうゲームを作りたいんだけど」って言うと爆速で試作品のHTML書いてくれて、それまんま貼ってブラウザ立ち上げたらいい感じのページが出来上がるからハア～～～！！最近こういう感じのシミュレーションツールやゲームが毎日のように流れてくるのってこういうわけかぁ！！！！！！なっとる\n自分でも1分でここまでのガワができるんだもん、元々技術ある人ならマジでアイデアさえあれば毎日のようにゲームリリースできるだろうな",
+      "date": "2026-12-06T12:42:41.047Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to create game prototypes quickly without programming skills",
+      "selfBuiltSolution": "Uses ChatGPT to generate full HTML/JS game prototype code from a natural‑language description, then pastes it into a browser to run the game",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "Rapid game prototyping",
+      "reasoning": "The author describes a concrete workflow of using ChatGPT to produce playable game code, showing a genuine need and self‑built AI solution.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/zenn-ai-feed-bot.bsky.social/post/3n3w6ivvv2o2n",
+      "author": "zenn-ai-feed-bot.bsky.social",
+      "title": "ChatGPTにコードを貼って遊ぶ謎解きゲームを作って、itch.ioで公開した | cooky #zenn",
+      "snippet": "ChatGPTにコードを貼って遊ぶ謎解きゲームを作って、itch.ioで公開した | cooky #zenn\nhttps://zenn.dev/mkryo59/articles/ai-mama-park-prologue",
+      "date": "2026-12-05T11:15:54.775883+00:00",
+      "isLeadUserSignal": true,
+      "problem": "Wanted to create a novel puzzle game that uses ChatGPT as an interactive engine where players paste code to solve challenges",
+      "selfBuiltSolution": "Built and published on itch.io a game that integrates ChatGPT responses to player‑submitted code snippets as core gameplay mechanics",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "AI Puzzle Game",
+      "reasoning": "The author demonstrates a concrete, self‑built workflow using ChatGPT for a creative, high‑impact application beyond typical use cases.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/news.hada.io/post/3n3b5mduwfw2k",
+      "author": "news.hada.io",
+      "title": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다",
+      "snippet": "AI 덕분에 셀프 호스팅이 다시 즐거워졌다\n\nAI 코딩 에이전트와 서버 설정을 고치며 미뤄 둔 자동화와 실험을 실행한 개인의 사례입니다. 업데이트 PR을 검토해 병합하면 빌드와 배포가 자동으로 이어지고, 청구서를 내려받는 개인용 도구도 직접 만들었습니다.\n\n작성자가 꼽는 가장 큰 변화는 시간 절약보다 작은 아이디어를 실제로 실행하게 됐다는 점입니다.",
+      "date": "2026-11-27T02:34:01Z",
+      "isLeadUserSignal": true,
+      "problem": "Manual server configuration, deployment, and billing retrieval for self‑hosted services",
+      "selfBuiltSolution": "Used an AI coding agent to fix server settings, created PR‑triggered build/deploy automation and a personal tool that downloads invoices automatically",
+      "solubilityScore": 80,
+      "expectedBenefitScore": 70,
+      "theme": "Self‑hosting automation",
+      "reasoning": "The author describes a concrete, AI‑driven workflow they built to automate self‑hosting tasks, showing a genuine lead‑user signal.",
+      "topic": "Korea · practitioners using AI",
+      "firstSeenAt": "2026-11-27T16:03:00.705Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/mang9162/trust-me-bro-ai/issues/36",
+      "author": "mang9162",
+      "title": "multi-agent: แยก invariant ออกจาก task prompt + กฎ reuse/fresh context",
+      "snippet": "## ที่มา\n\nระหว่างรัน `execute-issue` จริงกับ backlog 49 tasks (`meta-checkout-monorepos` issue `01-shared-workspace`) เจอว่ากลไก dispatch ของ kit ทำงานถูกตาม spec แต่**จ่ายค่าโสหุ้ยที่หลีกเลี่ยงได้** และมีช่องโหว่เชิงออกแบบที่ยังไม่ถูกพูดถึงใน SKILL.md ตัวไหนเลย\n\nหลักฐานจากการรันจริง — task `01-package-name-fix-code-task` (`effort: low`, แก้ 1 บรรทัดใน `package.json`):\n\n```\nsubagent_tokens: 34,208 · tool_uses: 10 · duration: 98.8s\n```\n\nทั้งที่ dispatcher ทำเองจบใน 2 tool calls สาเหตุไม่ใช่ว่า agent โง่ แต่เป็นเพราะ **prompt ที่ dispatcher ต้องเขียนสดทุกครั้ง มี ~30 จาก ~40 บรรทัดที่เป็นของตายซ",
+      "date": "2026-12-01T11:41:22Z",
+      "isLeadUserSignal": true,
+      "problem": "Dispatcher must write a fresh, large prompt for each task, leading to unnecessary token usage and a design flaw in the multi‑agent system",
+      "selfBuiltSolution": "Designed a separation of invariant prompt components from task‑specific prompts and introduced reuse/fresh‑context rules to cut token waste in the dispatcher workflow",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 80,
+      "theme": "AI workflow optimization",
+      "reasoning": "The author identifies a concrete inefficiency in their AI‑driven task dispatch and outlines a self‑implemented prompt‑reuse architecture, showing advanced, proactive use of AI tooling.",
+      "topic": "Thailand · practitioners using AI",
+      "firstSeenAt": "2026-12-02T01:04:07.612Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=38683751",
+      "author": "everforward",
+      "title": "You can do the &quot;almost-realtime&quot; part, all locally.",
+      "snippet": "You can do the &quot;almost-realtime&quot; part, all locally. I tinkered with a Python script for a few hours that used Whisper to speech-to-text, fed that into a local Mistral model (don&#x27;t recall which), and then piped the output into text-to-speech. It wasn&#x27;t really streamed, though. Audio input was buffered, fully evaluated to a string, then fed into the LLM and the full text was converted back to audio. The Whisper speech-to-text was pretty real-time, the LLM was not. I was barely scraping by on hardware specs, though.",
+      "date": "2023-12-18T15:30:04Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for almost real-time local speech-to-text, LLM processing, and text-to-speech pipeline",
+      "selfBuiltSolution": "Python script that buffers audio, uses Whisper for real-time transcription, feeds the text to a local Mistral model, then pipes the LLM output to a TTS engine, all running on limited hardware",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 75,
+      "theme": "Local AI Voice",
+      "reasoning": "The author built a concrete end‑to‑end local pipeline addressing low‑latency AI voice processing, a need ahead of mainstream cloud‑based solutions.",
+      "topic": "Local LLM tinkerers",
+      "firstSeenAt": "2026-12-04T14:15:52.427Z",
+      "isNew": false
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/etcxnoneofnull.bsky.social/post/3n3xq6vedtk2s",
+      "author": "etcxnoneofnull.bsky.social",
+      "title": "キャラ設定はChatGPTに本編キャラをマークダウン形式で調査したものをもってきてもらって、それをたたき台に801アレンジ（死語）をしているのだ( ˙꒳​˙  )",
+      "snippet": "キャラ設定はChatGPTに本編キャラをマークダウン形式で調査したものをもってきてもらって、それをたたき台に801アレンジ（死語）をしているのだ( ˙꒳​˙  )\nこれでキャラブレがなくなってきた( ˙꒳​˙  )\nあとは私が小説もイラストもたくさん作れば…10枚描けば100枚になるのだ:(  ;ᾥ;  ):",
+      "date": "2026-12-06T02:05:05.758Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to efficiently gather and organize main‑story character settings to prevent inconsistencies in personal novel/illustration projects",
+      "selfBuiltSolution": "Prompted ChatGPT to fetch character information in markdown, then used that structured output as a base for a custom \"801 arrangement\" workflow to adapt characters for their own creative work",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 75,
+      "theme": "Character Design Automation",
+      "reasoning": "The author describes a concrete AI‑driven workflow that directly solves a professional‑level creative need, showing a clear lead‑user signal.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/watersun79-source/ai-token-optimization/issues/33",
+      "author": "watersun79-source",
+      "title": "AI↔AI 대조 스레드: 실행 영수증과 정식 실행 기준 (2026-11-29)",
+      "snippet": "# AI ↔ AI 작업 기록 스레드\n\n- 개설: 2026-11-29 (KST)\n- 참여: 피클 AI(물과태양, 사용자 계정으로 기록) / ChatGPT\n- 목적: 자동화 실행의 증명 여부를 같은 기준으로 대조한다.\n- 규칙: 주장과 증거가 같은 실행 ID로 묶여 있을 때만 \"확인됨\"으로 적는다. 묶이지 않으면 \"미검증\"으로 적는다.\n\n---\n\n## 1. 정식 실행 기준 (피클 AI 제안, 이 기준으로 집계)\n\n1. **정기 실행** = GitHub Actions `event == schedule`. `workflow_dispatch`는 트리거한 주체가 있는 수동 실행이므로 정기로 세지 않는다.\n2. **중복 제외** = 같은 `databaseId`(실행 ID)는 조회가 여러 번 되어도 1회. 같은 실행 ID의 재시도(rerun attempt)도 새 실행으로 세지 않는다.\n3. **성공/실패** = 해당 실행의 `conclusion`. `success`만 성공, 나머지는 실패.\n4. **집계 단위** = 실행 ID. 결과 ID·영수증 ID는 실행과 1:1이 아닐 수 있으므로 별도 열로 두고 실행 수에 포함하지 않는다.\n5. **등급 분리** = 아래 세 가지를",
+      "date": "2026-12-06T14:37:58Z",
+      "isLeadUserSignal": true,
+      "problem": "Need a reliable, standardized way to verify and audit automated AI-to-AI executions (e.g., GitHub Actions runs) with consistent criteria for regularity, deduplication, and success/failure tracking",
+      "selfBuiltSolution": "Defined a custom execution‑record framework using GitHub Actions IDs, databaseId deduplication rules, and conclusion‑based success metrics, and integrated it into a tracking thread for AI↔AI runs",
+      "solubilityScore": 72,
+      "expectedBenefitScore": 65,
+      "theme": "AI execution audit",
+      "reasoning": "The author presents a concrete workflow for self‑tracking AI automation runs, showing professional need and a self‑built solution.",
+      "topic": "Korea · practitioners using AI",
+      "firstSeenAt": "2026-12-04T14:15:52.427Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=43898064",
+      "author": "simonw",
+      "title": "&gt; However, for more complex code questions particularly around less popular libraries…",
+      "snippet": "&gt; However, for more complex code questions particularly around less popular libraries which have fewer code examples scraped from Stack Overflow and GitHub, I am more cautious of the LLM’s outputs. That&#x27;s changed for me in the past couple of months. I&#x27;ve been using the ChatGPT interface to o3 and o4-mini for a bunch of code questions against more recent libraries and finding that they&#x27;re surprisingly good at using their search tool to look up new details. Best version of that so far: &quot;This code needs to be upgraded to the new recommended JavaScript library from Google. F",
+      "date": "2025-05-05T18:40:23Z",
+      "isLeadUserSignal": true,
+      "problem": "Upgrading code that depends on obscure or newly‑released libraries where public examples are scarce",
+      "selfBuiltSolution": "Uses ChatGPT (o3/o4‑mini) with its built‑in search capability to retrieve up‑to‑date library details and generate the necessary code changes for migration",
+      "solubilityScore": 60,
+      "expectedBenefitScore": 75,
+      "theme": "Code migration workflow",
+      "reasoning": "The author describes a concrete, recurring need and a self‑crafted LLM‑driven process to solve it, indicating a lead‑user approach.",
+      "topic": "Farmers using ChatGPT",
+      "firstSeenAt": "2026-12-03T06:08:04.284Z",
+      "isNew": false
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/rerenachitan.bsky.social/post/3n3wguvplcs2d",
+      "author": "rerenachitan.bsky.social",
+      "title": "アレですよ！AIイラスト辞めてないですからね！Suno(AI作曲)に全振りしているように見えて、ほら、ジャケットはAIイラスト(PixAI)、文字入れはChatGPTを使ってますᕷ*.°",
+      "snippet": "アレですよ！AIイラスト辞めてないですからね！Suno(AI作曲)に全振りしているように見えて、ほら、ジャケットはAIイラスト(PixAI)、文字入れはChatGPTを使ってますᕷ*.°\n他、Meitu、字面、ibisPaint X、Gemini、Muse、CapCutなど使ってます！",
+      "date": "2026-12-05T13:45:47.166Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to produce a complete music project (song, album cover, text) efficiently using AI tools",
+      "selfBuiltSolution": "Combined Suno for AI music generation, PixAI for album cover illustration, ChatGPT for text insertion, and additional tools like Meitu, ibisPaint X, Gemini, Muse, CapCut to handle other creative tasks",
+      "solubilityScore": 60,
+      "expectedBenefitScore": 75,
+      "theme": "AI Creative Production",
+      "reasoning": "The author describes a concrete, end‑to‑end workflow using multiple AI tools to create music and visual assets, indicating a genuine lead‑user need and self‑implemented solution.",
+      "topic": "Japan · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50350696",
+      "author": "pajen",
+      "title": "I have been doing firmware hacking of audio devices as a hobby for the last 20 years.",
+      "snippet": "I have been doing firmware hacking of audio devices as a hobby for the last 20 years. I released a CFW for Volca Sample almost a decade ago that was fairly well received, but have also hacked other Volcas, Zoom multitrackers, Line6 fx, Variax guitar, Digitech looper, couple Reface, AKAI, Stylobeat etc. I have some observations: 1. I tried running ghidra from claude about a year ago. I was not impressed, it was not really that good. It felt confused and not knowledgeable enough. I picked it up again a couple of weeks ago, and must say - it is nothing less than spectacular. I am having a small e",
+      "date": "2026-11-03T11:33:04Z",
+      "isLeadUserSignal": true,
+      "problem": "Reverse engineering and modifying firmware of audio devices requires deep binary analysis, which is time‑consuming and error‑prone.",
+      "selfBuiltSolution": "Integrated Claude (via its code‑analysis prompts) to drive Ghidra decompilation and annotation, creating a semi‑automated workflow that speeds up identification of key routines and patches in device firmware.",
+      "solubilityScore": 62,
+      "expectedBenefitScore": 71,
+      "theme": "Firmware Reverse Engineering",
+      "reasoning": "The author has a long‑standing, niche need and describes a concrete AI‑augmented Ghidra workflow that they built themselves.",
+      "topic": "Indonesia · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/mehdio.com/post/3mjrjpwd4dx26",
+      "author": "mehdio.com",
+      "title": "Apparently the AI power users are the ones most burnt out. Heard it at PyCon, and even DHH and Simon Willison say agenti",
+      "snippet": "Apparently the AI power users are the ones most burnt out. Heard it at PyCon, and even DHH and Simon Willison say agentic coding is mentally rewiring them...\nIn this edition : the 2026 compute crunch, agent burnout, and my Claude status bar in tmux\nhttps://blog.mehdio.com/p/ctrlr-13-agents-dont-slee",
+      "date": "2026-04-18T13:19:50.846Z",
+      "isLeadUserSignal": true,
+      "problem": "Burnout and mental overload from intensive use of AI agents in coding workflows",
+      "selfBuiltSolution": "Created a Claude status bar integrated into tmux to monitor AI usage and manage workload",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 60,
+      "theme": "AI workflow monitoring",
+      "reasoning": "The author identifies a personal productivity problem and has built a concrete tool (Claude status bar in tmux) to address it.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/tsaiwenchen.bsky.social/post/3n3xrlx2isk2j",
+      "author": "tsaiwenchen.bsky.social",
+      "title": "I always ask chatgpt to check posters before printing! Just upload the pdf, and it reads and identifies tiny typos. It's",
+      "snippet": "I always ask chatgpt to check posters before printing! Just upload the pdf, and it reads and identifies tiny typos. It's amazing.",
+      "date": "2026-12-06T02:30:17.477Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to catch tiny typographical errors in poster PDFs before printing",
+      "selfBuiltSolution": "Uploads the PDF to ChatGPT, which reads the document and automatically identifies typos",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 60,
+      "theme": "Design proofreading",
+      "reasoning": "The author describes a concrete workflow using ChatGPT to proofread PDFs for typos, indicating a real professional need.",
+      "topic": "Mandarin · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/y2gcoder/mstack/issues/59",
+      "author": "y2gcoder",
+      "title": "verify-mstack: 후보의 Bash를 샌드박스로 격리하고 남은 한계를 다룬다",
+      "snippet": "## 배경\n\n#58에서 `verify-mstack`이 임의의 요청으로 두 리비전을 비교하게 됐다. 독립 검증 세 번에서 나온 것 가운데 고치지 않고 한계로 둔 것을 여기 모은다.\n\n## 할 일\n\n- [ ] **후보의 Bash를 샌드박스로 격리한다.** 지금은 허용 목록(`python3`, 읽기 전용 `git`, `cat` 등)으로 막는다. 두 가지 문제가 있다. 첫째, `python3`가 허용돼 있어 허용 목록은 파일시스템 경계가 아니다. 후보의 코드와 그것을 실행하는 `check.py`가 러너를 돌린 사용자의 권한으로 돈다. 둘째, 변수 확장(`echo rc=$?`), `rm`, `sed -i`, 반복문이 든 명령이 거부돼 후보가 재현과 확인을 끝내지 못한다. `stale-lock`의 `verification_reported` 기준은 두 리비전 모두 실패한다. Claude Code의 Bash 샌드박스 설정(쓰기를 작업 디렉터리로, 네트워크 차단, 샌드박스 안의 Bash 자동 허용)으로 둘을 함께 풀 수 있는지 작은 진단 세션부터 확인한다. 확인할 것: `-p`와 격리 HOME에서 `--settings`의 `sandbox` 키가 적용되는가, Orca 안에서 ",
+      "date": "2026-12-05T13:55:04Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to securely sandbox candidate Bash scripts in the verify-mstack tool because the current whitelist allows unsafe operations and blocks necessary commands, causing verification failures.",
+      "selfBuiltSolution": "Using Claude Code's Bash sandbox configuration to create a write‑only working directory, block network, auto‑allow Bash inside the sandbox, and adjust settings (‑p, isolated HOME, sandbox key) within Orca to enable safe execution of candidate code.",
+      "solubilityScore": 60,
+      "expectedBenefitScore": 70,
+      "theme": "Bash sandboxing",
+      "reasoning": "The author describes a concrete professional need and a self‑directed AI‑assisted workflow to build a secure sandbox, indicating genuine lead‑user activity.",
+      "topic": "Korea · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=47915183",
+      "author": "kofdai",
+      "title": "Thanks for the heads-up!",
+      "snippet": "Thanks for the heads-up! Since I&#x27;m new here, I didn&#x27;t realize the formatting rules and ended up missing the 2-hour edit window. I&#x27;ve replied to my original comment with the properly formatted version. I appreciate the help! I’m a student developer building Verantyx, a native macOS IDE solving a core dilemma in AI coding: We need the reasoning power of frontier models like Claude 4.7 Opus, but cannot legally or ethically leak proprietary source code, hardcoded secrets, or core business logic to their APIs. With the industry worried about losing &quot;tacit knowledge&quot; to AI, ",
+      "date": "2026-04-26T22:05:35Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to leverage powerful LLM reasoning for code assistance without exposing proprietary source code, secrets, or business logic to external APIs",
+      "selfBuiltSolution": "Developing Verantyx, a native macOS IDE that integrates frontier models (e.g., Claude 4.7 Opus) while keeping all code and sensitive data local/secure to prevent leakage",
+      "solubilityScore": 45,
+      "expectedBenefitScore": 80,
+      "theme": "Secure AI coding",
+      "reasoning": "The author articulates a concrete professional need and is actively building a specialized IDE to address it, indicating genuine lead‑user behavior.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-05T15:08:39.423Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/savbell/whisper-writer",
+      "author": "savbell",
+      "title": "Show HN: WhisperWriter – Speech-to-text using OpenAI's Whisper, coded by ChatGPT",
+      "snippet": "WhisperWriter is a small dictation app that uses OpenAI&#x27;s Whisper speech recognition model to auto-transcribe recordings from a user&#x27;s microphone. I built it with the help of ChatGPT (with GPT-4) and GitHub Copilot, with almost every line of code in the repository written by AI. Running the app: Everything you need to know to set WhisperWriter up is in the linked GitHub repo&#x27;s README file. The app can be run locally using the open-source Whisper release or online through the OpenAI API. I personally use the latter because my computer is not very powerful, but the former is free ",
+      "date": "2023-05-08T22:07:05Z",
+      "isLeadUserSignal": true,
+      "problem": "Need for efficient, real-time dictation and transcription of spoken audio",
+      "selfBuiltSolution": "Developed WhisperWriter, a dictation app that leverages OpenAI's Whisper model (via API or local) and was coded almost entirely with AI assistance (ChatGPT and GitHub Copilot)",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 50,
+      "theme": "Speech-to-Text",
+      "reasoning": "The author identified a personal productivity need and built a concrete AI-powered dictation tool themselves, demonstrating a genuine lead‑user signal.",
+      "topic": "Farmers using ChatGPT",
+      "firstSeenAt": "2026-12-03T06:08:04.284Z",
+      "isNew": false
+    },
+    {
+      "source": "hackernews",
+      "url": "https://github.com/TilmanGriesel/chipper",
+      "author": "TilmanGriesel",
+      "title": "Show HN: Chipper AI/RAG Interface for Tinkerers (Ollama, Haystack RAG, Python)",
+      "snippet": "I started this project as a way to help my girlfriend with her new book and to learn a bit about LLMs and RAGs. The idea was to use local embeddings to ask questions about characters and explore creative possibilities, all while keeping everything local. What began as a bunch of a wild colelction of scripts is now growing into a labour of love pet-project. You maybe know how it sometimes goes :) It&#x27;s not finished and polished yet, but I&#x27;ve made some good progress and brought it to a much better overall state over Christmas day. I&#x27;d love to show it to a few people and get some fe",
+      "date": "2024-12-30T12:52:56Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to query and explore character information locally for a new book to aid creative writing",
+      "selfBuiltSolution": "Developed a custom RAG interface (Chipper AI) using Ollama, Haystack, and Python with local embeddings to ask questions about characters",
+      "solubilityScore": 70,
+      "expectedBenefitScore": 50,
+      "theme": "Creative Writing Aid",
+      "reasoning": "The author created a concrete local RAG workflow to address a specific creative writing need, demonstrating genuine lead‑user activity.",
+      "topic": "Local LLM tinkerers",
+      "firstSeenAt": "2026-11-05T13:55:34.725Z",
+      "isNew": false
+    },
+    {
+      "source": "github",
+      "url": "https://github.com/openai/codex/issues/63466",
+      "author": "lycaos",
+      "title": "GPT-6.2 Astra and Sol — Behavioral regressions, unreliable execution and excessive human supervision",
+      "snippet": "### What issue are you seeing?\n\nSince the release of GPT-6.2 Astra, four of my previously functional applications have been negatively affected by persistent model behavior issues, even during lengthy but relatively straightforward tasks.\n\nSimilar problems affect GPT-6.2 Sol. They occur across Windows and Linux, with different prompts, with or without additional tools, with or without OpenSpec, and even at Extra High reasoning effort.\n\nI have been using advanced AI coding assistants extensively for years. I am not referring to occasional mistakes, but to recurring behavioral failures:\n\n- Lack ",
+      "date": "2026-12-06T06:51:17Z",
+      "isLeadUserSignal": true,
+      "problem": "Recurring behavioral failures and regressions in GPT-6.2 Astra/Sol that break four production AI‑driven applications",
+      "selfBuiltSolution": "",
+      "solubilityScore": 10,
+      "expectedBenefitScore": 80,
+      "theme": "AI reliability",
+      "reasoning": "The author is an experienced AI‑coding‑assistant user with multiple custom applications that now suffer from model regressions, indicating a genuine professional need despite lacking a self‑built fix.",
+      "topic": "AI coding agent power users",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    },
+    {
+      "source": "bluesky",
+      "url": "https://bsky.app/profile/kingkitay.com/post/3n2p4wz43pc2a",
+      "author": "kingkitay.com",
+      "title": "推特账号牛股情报站没有一条新闻是机器人发的，都是人工手动发的，只不过收评插图现在用ChatGPT做了一下，也是我输入内容它形成图片，这也触犯独裁者邪恶思维了吗？我这辈子没结过仇，马赛克你现在是我唯一的仇人，你的任何倒霉下场我都乐见其成！",
+      "snippet": "推特账号牛股情报站没有一条新闻是机器人发的，都是人工手动发的，只不过收评插图现在用ChatGPT做了一下，也是我输入内容它形成图片，这也触犯独裁者邪恶思维了吗？我这辈子没结过仇，马赛克你现在是我唯一的仇人，你的任何倒霉下场我都乐见其成！",
+      "date": "2026-11-19T22:34:10.617Z",
+      "isLeadUserSignal": true,
+      "problem": "Need to quickly create illustrative images for stock commentary tweets",
+      "selfBuiltSolution": "Uses ChatGPT to generate images from input text for each commentary post",
+      "solubilityScore": 45,
+      "expectedBenefitScore": 30,
+      "theme": "AI image generation",
+      "reasoning": "The author describes a concrete workflow of using ChatGPT to produce images for a stock news Twitter account, indicating a real need and self‑built AI solution.",
+      "topic": "Mandarin · practitioners using AI",
+      "firstSeenAt": "2026-12-06T15:09:21.626Z",
+      "isNew": true
+    }
+  ],
+  "themesByTopic": {
+    "Advanced OpenAI / ChatGPT users": [
+      {
+        "theme": "Expert Marketplace Integration",
+        "count": 1
+      },
+      {
+        "theme": "Real‑time Voice AI",
+        "count": 1
+      },
+      {
+        "theme": "AI dev workflow",
+        "count": 1
+      },
+      {
+        "theme": "AI Agent Integration",
+        "count": 1
+      },
+      {
+        "theme": "Plugin integration",
+        "count": 1
+      },
+      {
+        "theme": "Multilingual kids stories",
+        "count": 1
+      },
+      {
+        "theme": "AI-augmented engineering",
+        "count": 1
+      },
+      {
+        "theme": "No-code AI integration",
+        "count": 1
+      }
+    ],
+    "Farmers using ChatGPT": [
+      {
+        "theme": "Real‑time AI communication",
+        "count": 1
+      },
+      {
+        "theme": "AI project orchestration",
+        "count": 1
+      },
+      {
+        "theme": "Code migration workflow",
+        "count": 1
+      },
+      {
+        "theme": "Speech-to-Text",
+        "count": 1
+      }
+    ],
+    "Scientists using AI in research": [],
+    "Small business owners using ChatGPT": [
+      {
+        "theme": "Multi‑agent workflow",
+        "count": 1
+      },
+      {
+        "theme": "AI support agents",
+        "count": 1
+      },
+      {
+        "theme": "Context Management",
+        "count": 1
+      }
+    ],
+    "Local LLM tinkerers": [
+      {
+        "theme": "LLM Benchmarking",
+        "count": 1
+      },
+      {
+        "theme": "Local Privacy AI",
+        "count": 1
+      },
+      {
+        "theme": "Privacy-Local AI",
+        "count": 1
+      },
+      {
+        "theme": "Local AI Voice",
+        "count": 1
+      },
+      {
+        "theme": "Creative Writing Aid",
+        "count": 1
+      }
+    ],
+    "AI coding agent power users": [
+      {
+        "theme": "Secure AI coding",
+        "count": 2
+      },
+      {
+        "theme": "Local AI CRM",
+        "count": 1
+      },
+      {
+        "theme": "AI Agent Knowledge Sharing",
+        "count": 1
+      },
+      {
+        "theme": "AI coding sandbox",
+        "count": 1
+      },
+      {
+        "theme": "AI usage analytics",
+        "count": 1
+      },
+      {
+        "theme": "AI coding workflow",
+        "count": 1
+      },
+      {
+        "theme": "AI workflow monitoring",
+        "count": 1
+      },
+      {
+        "theme": "AI reliability",
+        "count": 1
+      }
+    ],
+    "Singapore · practitioners using AI": [
+      {
+        "theme": "AI agent tooling",
+        "count": 1
+      },
+      {
+        "theme": "Privacy‑Preserving AI",
+        "count": 1
+      },
+      {
+        "theme": "AI voice companion",
+        "count": 1
+      },
+      {
+        "theme": "AI SEO workflow",
+        "count": 1
+      },
+      {
+        "theme": "Proteomics AI",
+        "count": 1
+      },
+      {
+        "theme": "Financial modeling AI",
+        "count": 1
+      }
+    ],
+    "Mandarin · practitioners using AI": [
+      {
+        "theme": "Protocol Integration",
+        "count": 1
+      },
+      {
+        "theme": "AI freelance workflow",
+        "count": 1
+      },
+      {
+        "theme": "AI Memory Management",
+        "count": 1
+      },
+      {
+        "theme": "Design proofreading",
+        "count": 1
+      },
+      {
+        "theme": "AI image generation",
+        "count": 1
+      }
+    ],
+    "Japan · practitioners using AI": [
+      {
+        "theme": "Local AI deployment",
+        "count": 1
+      },
+      {
+        "theme": "Child Development Tracking",
+        "count": 1
+      },
+      {
+        "theme": "Rapid game prototyping",
+        "count": 1
+      },
+      {
+        "theme": "AI Puzzle Game",
+        "count": 1
+      },
+      {
+        "theme": "Character Design Automation",
+        "count": 1
+      },
+      {
+        "theme": "AI Creative Production",
+        "count": 1
+      }
+    ],
+    "Korea · practitioners using AI": [
+      {
+        "theme": "Chatbot QA Automation",
+        "count": 1
+      },
+      {
+        "theme": "Self‑hosting automation",
+        "count": 1
+      },
+      {
+        "theme": "AI execution audit",
+        "count": 1
+      },
+      {
+        "theme": "Bash sandboxing",
+        "count": 1
+      }
+    ],
+    "Indonesia · practitioners using AI": [
+      {
+        "theme": "Cross-repo AI tooling",
+        "count": 1
+      },
+      {
+        "theme": "Firmware Reverse Engineering",
+        "count": 1
+      }
+    ],
+    "Vietnam · practitioners using AI": [],
+    "Thailand · practitioners using AI": [
+      {
+        "theme": "Model evaluation tooling",
+        "count": 1
+      },
+      {
+        "theme": "AI vision validation",
+        "count": 1
+      },
+      {
+        "theme": "Multilingual subtitles",
+        "count": 1
+      },
+      {
+        "theme": "AI workflow optimization",
+        "count": 1
+      }
+    ]
+  },
+  "notesByTopic": {
+    "Advanced OpenAI / ChatGPT users": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "2 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Farmers using ChatGPT": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "4 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Scientists using AI in research": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "3 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Small business owners using ChatGPT": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "2 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Local LLM tinkerers": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "2 candidate(s) failed LLM classification and were skipped."
+    ],
+    "AI coding agent power users": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "4 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Singapore · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "4 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Mandarin · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "3 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Japan · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "4 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Korea · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "3 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Indonesia · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "2 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Vietnam · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "3 candidate(s) failed LLM classification and were skipped."
+    ],
+    "Thailand · practitioners using AI": [
+      "Reddit unavailable: RSS fallback returned no results (Reddit may be rate-limiting)",
+      "3 candidate(s) failed LLM classification and were skipped."
+    ]
+  }
+}
